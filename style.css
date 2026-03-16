@@ -1,0 +1,37 @@
+body{
+    text-align: center;
+    color: #82a5ca;
+    font-family: "Orbitron", sans-serif;
+    margin: 0;
+}
+.hero{
+    background-image: url("Space.gif");/*GIFHY.com*/
+    background-size: cover;
+    background-position: center;
+    padding: 20px 0;
+}
+#logo{
+    padding-top: 20px;
+    width: 150px;
+}
+.btn{
+    margin: 30px auto;
+    padding: 7px 14px;
+    border-radius: 7px;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bolder;
+    color: #82a5ca;
+    background-color: white;
+}
+#cta{
+    /* text-decoration: underline; */
+    border-bottom: 4px solid white;
+}
+.second{
+    border-top: 6px solid #82a5ca;
+    padding-top: 20px;
+}
+h1{
+    text-shadow: 0px 0px 3px black;
+    /*    horizontal vertical blur color */
+}
